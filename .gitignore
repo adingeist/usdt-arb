@@ -1,0 +1,5 @@
+.venv
+.DS_Store
+ledger/*.csv
+__pycache__
+.pytest_cache
